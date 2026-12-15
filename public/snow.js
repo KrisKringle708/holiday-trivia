@@ -1,0 +1,3 @@
+(function(){const c=document.getElementById('snow'),x=c.getContext('2d');let f=[];const rs=()=>{c.width=innerWidth;c.height=innerHeight};rs();onresize=rs;
+for(let n=0;n<90;n++)f.push({x:Math.random()*innerWidth,y:Math.random()*innerHeight,r:Math.random()*3+1,s:Math.random()+.5});
+(function d(){x.clearRect(0,0,c.width,c.height);x.fillStyle='#fff';f.forEach(o=>{x.beginPath();x.arc(o.x,o.y,o.r,0,7);x.fill();o.y+=o.s;o.x+=Math.sin(o.y/40)*.5;if(o.y>c.height){o.y=-5;o.x=Math.random()*c.width}});requestAnimationFrame(d)})()})();
