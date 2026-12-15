@@ -1,0 +1,22 @@
+*{box-sizing:border-box}body{margin:0;font-family:'Trebuchet MS',Arial,sans-serif;color:#fff;min-height:100vh;background:radial-gradient(circle at top,#1b5e3b,#0b2e1f 70%)}
+#snow{position:fixed;inset:0;pointer-events:none;z-index:0}
+.wrap{position:relative;z-index:1;max-width:1000px;margin:0 auto;padding:20px;text-align:center}
+h1{font-size:2.4rem;margin:.3em 0;text-shadow:0 3px 0 #8b1a1a}h2{margin:.3em 0}
+.card{background:rgba(0,0,0,.38);border:3px solid #ffd700;border-radius:20px;padding:20px;margin:14px 0}
+input[type=text],input:not([type]),input[type=tel]{font-size:1.4rem;padding:12px;border-radius:12px;border:none;text-align:center;width:100%;max-width:320px;margin:6px 0}
+.btn{background:#c0392b;color:#fff;border:3px solid #ffd700;font-size:1.25rem;padding:12px 26px;border-radius:14px;cursor:pointer;font-weight:bold;margin:8px}
+.btn:hover{transform:scale(1.04)}.btn.sec{background:#1e5f8a}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.ans{font-size:1.25rem;font-weight:bold;color:#fff;border:none;border-radius:14px;padding:26px 10px;box-shadow:0 5px 0 rgba(0,0,0,.35);cursor:pointer;position:relative}
+.ans.big{padding:34px 10px;font-size:1.5rem;cursor:default}
+.ans:disabled{opacity:.4;cursor:default}.ans.dim{opacity:.35}.ans.right{outline:6px solid #ffd700;opacity:1}
+.a0{background:#c0392b}.a1{background:#1e8449}.a2{background:#2471a3}.a3{background:#d4ac0d;color:#222}
+.cnt{position:absolute;top:6px;right:12px;font-size:1.1rem}
+.bar{height:16px;background:#0006;border-radius:8px;overflow:hidden;margin:8px 0}.bar div{height:100%;background:#ffd700;width:100%}
+.top{display:flex;justify-content:space-between;font-size:1.1rem}
+.row{display:flex;justify-content:space-between;background:#fff2;border-radius:12px;padding:10px 16px;margin:6px 0;font-size:1.25rem}
+.row.me{background:#ffd70066}.pin{font-size:5rem;letter-spacing:.15em;font-weight:bold;color:#ffd700}
+.chip{display:inline-block;background:#fff3;border-radius:20px;padding:6px 14px;margin:4px;font-size:1.1rem}
+.big{font-size:4rem}.hide{display:none}.rounds label{display:block;text-align:left;font-size:1.2rem;margin:8px auto;max-width:380px}
+select{font-size:1.1rem;padding:8px;border-radius:8px}.err{color:#ffb3b3;min-height:1.4em}
+@media(max-width:600px){h1{font-size:1.8rem}.pin{font-size:3.2rem}}
